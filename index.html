@@ -11,5 +11,41 @@
     </h1>
     <a href="vendas.html">Ir para a página de vendas</a>
     <a href="blog.html">Ir para a página de blog</a>
+
+    <!-- Situações problema e como resolver
+     1 - Removendo arquivos da area de stage
+      git status     (Sempre verificar o status do repositório antes de qualquer ação)
+      git reset      (remove arquivos da area de stage, mas mantém as alterações no arquivo)
+     
+     2 - Desfazendo alterações não salvas
+      git status     (Sempre verificar o status do repositório antes de qualquer ação)
+      git reset      (remove arquivos da area de stage, mas mantém as alterações no arquivo)
+      git clean -df  (remove arquivos não rastreados)
+      git checkout -- . (desfaz alterações em arquivos rastreados)
+
+     3 - O que fazer quando abre o editor VIM
+      Estas ações acontecem quando o Git precisa de uma mensagem de commit, mas não foi especificada na linha de comando.
+      Exemplo: ao usar o git commit sem escrever a mensagem do commit,
+      o Git abre o editor VIM para que seja escrita a mensagem, basta apertar o "i" e escrever a mensagem do commit.
+      Para sair do VIM, pressione ESC e digite :q! para sair sem salvar 
+      ou :wq para salvar e sair.
+
+     4 - Como desfazer o ultimo commit
+      git reset
+      --soft HEAD~1 (desfaz o ultimo commit, mas mantém as alterações no arquivo)
+
+     5 - Como desfazer o ultimo commit e as alterações no arquivo
+      git reset --hard <codigo_do_commit> (desfaz um dado commit e as alterações no arquivo)
+      git reset --hard HEAD~1 (desfaz o ultimo commit e as alterações no arquivo)
+
+     6 - Como atualizar o repositório local em relação ao repositório remoto
+      git status (Sempre verificar o status do repositório antes de qualquer ação)
+      git pull <origin> <main> (atualiza o repositório local com as alterações do repositório remoto e altera a branch atual)
+
+     7 - Como resolver push rejeitado, quando o repositório remoto tem alterações que não estão no repositório local
+      git status (Sempre verificar o status do repositório antes de qualquer ação)
+      git pull <nome_do_remote> <nome_da_branch> (atualiza o repositório local com as alterações do repositório remoto e altera a branch atual)
+      git push (envia as alterações para o repositório remoto)
+     -->
 </body>
 </html>

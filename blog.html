@@ -6,9 +6,35 @@
     <title>Document</title>
 </head>
 <body>
-    <!-- Aula 1 - Introdução ao GitHub - Clonando um repositório
-    git clone git@github.com:<nome_do_usuario>/<nome_do_repositorio></nome_do_repositorio>.git - 
+    <!--
+    Aula 1 - Introdução ao GitHub - Clonando um repositório
+    git clone git@github.com:<nome_do_usuario>/<nome_do_repositorio></nome_do_repositorio>.git
+    git add .
+    git commit -m "Mensagem do commit"
+    git push
+    ou git push -u origin main
     clona o repositório do GitHub para a máquina local  
+
+    git checkout - Volta/Modifica a branch atual, voltando para branches passadas ou criando novas branches
+    git checkout <nome_da_branch> - Cria uma nova branch e muda para ela/muda para a branch especificada, não mexer na branch antiga, pois pode gerar conflitos
+    git checkout main - Muda para a branch main, voltando para a branch principal
+    head - mostra o ultimo commit realizado na branch corrente, para se refenciar a commit anteriores usa-se head~1(penúltimo), head~2(antepenúltimo), etc
+    git checkout HEAD~1 - volta para o commit anterior ao último commit realizado na branch corrente
+
+    importante: para desfazer modificações fora do head usar
+    git reset
+    git clean -df
+    git checkout -- .
+    
+    arquivo .gitignore - arquivo que serve para ignorar arquivos e pastas do repositório ao salvar no git,
+    não sendo versionados, como arquivos de configuração, arquivos temporários, etc
+    também é possivel salvar outros arquivos .gitignore em subpastas do repositório, 
+    para indicar o que deve ser ignorado por cada subpasta.
+    Casos comuns de arquivos que não devem ser salvos pelo git:
+    Arquivos compilados,
+    Arquivos de bibliotecas externas usadas no projeto,
+    Arquivos de configuração da IDE,
+    Arquivos de configuração do sistema
     -->
     <h1>
         Página de Blog
